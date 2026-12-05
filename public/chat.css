@@ -1,0 +1,200 @@
+.assistant-launcher {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px 20px;
+  border-radius: 30px;
+  background: var(--blue);
+  color: white;
+  box-shadow: 0 6px 24px #142e5833;
+  font-size: 13px;
+  font-weight: 600;
+}
+body:has(#privacy-dialog[open]) .assistant-launcher {
+  bottom: 122px;
+}
+body:has(dialog:modal) .assistant-launcher {
+  display: none;
+}
+.assistant-dialog {
+  position: fixed;
+  inset: auto 20px 20px auto;
+  margin: 0;
+  width: min(430px, calc(100vw - 40px));
+  height: min(700px, calc(100dvh - 40px));
+  max-height: calc(100dvh - 40px);
+  z-index: 40;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 60px #142e5833;
+}
+.assistant-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.assistant-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 20px;
+  background: var(--navy);
+  color: white;
+  flex-shrink: 0;
+}
+.assistant-header h2 {
+  font-size: 22px;
+  letter-spacing: -0.6px;
+}
+.assistant-header p {
+  font-size: 11px;
+  color: var(--gold-light);
+  margin-top: 3px;
+}
+.assistant-header .close-button {
+  border-color: #ffffff50;
+}
+.assistant-tools {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--line);
+  flex-shrink: 0;
+}
+.assistant-tools button {
+  font-size: 10px;
+  padding: 4px;
+}
+.assistant-tools button:hover {
+  text-decoration: underline;
+  color: var(--blue);
+}
+.assistant-log {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 18px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  background: #f5f7fb;
+  scrollbar-width: thin;
+}
+.chat-message {
+  border-radius: 12px;
+  padding: 12px 14px;
+  max-width: 94%;
+  flex-shrink: 0;
+}
+.chat-message p {
+  font-size: 12px;
+  line-height: 1.7;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.chat-message-bot {
+  align-self: flex-start;
+  background: white;
+  border: 1px solid var(--line);
+  border-bottom-left-radius: 3px;
+}
+.chat-message-user {
+  align-self: flex-end;
+  background: #e6edfa;
+  border-bottom-right-radius: 3px;
+}
+.assistant-actions {
+  padding: 12px 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  max-height: 142px;
+  overflow-y: auto;
+  border-top: 1px solid var(--line);
+  flex-shrink: 0;
+  scrollbar-width: thin;
+}
+.chat-choice {
+  border: 1px solid #c9d6ec;
+  color: var(--blue);
+  padding: 8px 11px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 11px;
+  line-height: 1.45;
+  background: white;
+}
+.chat-choice:hover {
+  background: var(--wash);
+  border-color: var(--blue);
+}
+.assistant-form {
+  display: flex;
+  gap: 9px;
+  padding: 10px 14px 8px;
+  border-top: 1px solid var(--line);
+  flex-shrink: 0;
+}
+.assistant-form textarea {
+  flex: 1;
+  min-height: 58px;
+  height: 58px;
+  max-height: 110px;
+  resize: vertical;
+  font-size: 12px;
+  padding: 10px;
+}
+.assistant-form .button {
+  align-self: center;
+  width: 42px;
+  min-height: 42px;
+  padding: 0;
+  font-size: 23px;
+}
+.assistant-disclaimer {
+  padding: 0 15px 11px;
+  font-size: 9px;
+  line-height: 1.6;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.chat-whatsapp {
+  width: 100%;
+  margin-top: 13px;
+  padding: 12px 14px;
+  font-size: 12px;
+}
+@media (max-width: 680px) {
+  .assistant-launcher {
+    bottom: 16px;
+    right: 16px;
+    padding: 13px 16px;
+    font-size: 12px;
+  }
+  body:has(#privacy-dialog[open]) .assistant-launcher {
+    bottom: 155px;
+  }
+  .assistant-dialog {
+    inset: auto 10px 10px;
+    width: calc(100vw - 20px);
+    height: min(680px, calc(100dvh - 20px));
+    max-height: calc(100dvh - 20px);
+  }
+  .assistant-header {
+    padding: 15px 17px;
+  }
+  .assistant-log {
+    padding: 14px 12px;
+  }
+  .assistant-actions {
+    padding: 10px 12px;
+    max-height: 130px;
+  }
+  .assistant-tools button {
+    font-size: 9px;
+  }
+}

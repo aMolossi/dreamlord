@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#193b73" />
+    <meta
+      name="description"
+      content="Colchões de molas ensacadas e espuma, bases box e baú, cabeceiras e kits para o quarto. Escolha seu conjunto DreamLord e leve a proposta ao WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta
+      property="og:title"
+      content="DreamLord — seu descanso, do seu jeito"
+    />
+    <meta
+      property="og:description"
+      content="Encontre seu colchão, combine os móveis e simule seu pagamento. Catálogo demonstrativo."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>DreamLord | Colchões, camas e conjuntos para o quarto</title>
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="chat.css" />
+    <link rel="preload" as="image" href="assets/hero-kit-azul-v2.webp" />
+
+    <script src="data.js" defer></script>
+    <script src="commerce.js" defer></script>
+    <script src="knowledge-base.js" defer></script>
+    <script src="knowledge-search.js" defer></script>
+    <script src="chat.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#catalogo">Pular para o catálogo</a>
+    <div class="announcement">
+      Seu quarto completo, em até <strong>10x sem juros</strong
+      ><span>ou 5% de desconto no Pix</span>
+    </div>
+    <header class="site-header">
+      <a href="#inicio" class="brand" aria-label="DreamLord, início"
+        ><img
+          src="assets/logo.png"
+          width="220"
+          height="75"
+          alt="DreamLord Colchões e Conforto"
+      /></a>
+      <nav aria-label="Menu principal">
+        <a href="#catalogo">Catálogo</a><a href="#conjuntos">Quarto completo</a
+        ><a href="#pagamento">Como pagar</a><a href="#duvidas">Dúvidas</a>
+      </nav>
+      <button class="button outline cart-trigger" data-cart>
+        <svg class="icon" aria-hidden="true">
+          <use href="assets/icons.svg#clipboard-check"></use>
+        </svg>
+        Meu orçamento <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </header>
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">DO SEU JEITO. PARA SUAS NOITES.</p>
+          <h1>
+            O conforto que<br />seu quarto<br /><span>estava pedindo.</span>
+          </h1>
+          <p class="hero-intro">
+            Do colchão certo ao conjunto completo. Escolha as peças, combine seu
+            estilo e deixe o resto da conversa com a gente.
+          </p>
+          <a class="button primary" href="#catalogo"
+            >Encontre seu novo descanso <span aria-hidden="true">↗</span></a
+          >
+          <button class="text-button" data-help>
+            Preciso de ajuda para escolher <span aria-hidden="true">→</span>
+          </button>
+          <div class="hero-pay">
+            <span class="gold-line"></span>
+            <p>
+              <strong>Até 10x sem juros</strong><br />Seu pedido começa com uma
+              conversa.
+            </p>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img
+            src="assets/hero-kit-azul-v2.webp"
+            width="1374"
+            height="1145"
+            alt="Kit DreamLord azul-marinho com cama, cabeceira capitonada, divã de pé de cama e poltrona oval no mesmo tecido"
+            fetchpriority="high"
+          />
+          <div class="hero-caption">
+            <span>UM QUARTO. VÁRIAS POSSIBILIDADES.</span
+            ><strong>Monte seu conjunto.</strong
+            ><a href="#conjuntos" aria-label="Conhecer conjuntos para o quarto"
+              >↗</a
+            >
+          </div>
+        </figure>
+      </section>
+      <section class="assurances" aria-label="Condições de atendimento">
+        <div>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons.svg#credit-card"></use>
+          </svg>
+          <p>
+            <strong>Pagamento que combina</strong
+            ><span>Pix, cartão, débito ou boleto</span>
+          </p>
+        </div>
+        <div>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons.svg#house"></use>
+          </svg>
+          <p>
+            <strong>Seu quarto, por inteiro</strong
+            ><span>Colchão, base e complementos</span>
+          </p>
+        </div>
+        <div>
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons.svg#message-circle"></use>
+          </svg>
+          <p>
+            <strong>Escolha acompanhada</strong
+            ><span>Tire dúvidas pelo WhatsApp</span>
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="catalog-section section"
+        id="catalogo"
+        aria-labelledby="catalog-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ENCONTRE O SEU CONFORTO</p>
+            <h2 id="catalog-title">
+              Cada quarto tem<br />seu jeito de descansar.
+            </h2>
+          </div>
+          <p>
+            Escolha uma categoria e descubra as opções.<br />Medidas e
+            composição ficam claras antes de adicionar.
+          </p>
+        </div>
+        <div
+          class="category-tabs"
+          role="group"
+          aria-label="Categorias de produtos"
+          id="categories"
+        ></div>
+        <form class="filters" id="filters" role="search">
+          <label class="search-field"
+            ><span class="sr-only">Buscar produto</span
+            ><svg class="icon" aria-hidden="true">
+              <use href="assets/icons.svg#search"></use></svg
+            ><input
+              type="search"
+              name="search"
+              placeholder="Busque colchão, baú, cabeceira…"
+              maxlength="100"
+          /></label>
+          <label
+            ><span>Medida</span
+            ><select name="size">
+              <option value="">Todas as medidas</option>
+              <option>Solteiro</option>
+              <option>Casal</option>
+              <option>Queen</option>
+              <option>King</option>
+            </select></label
+          >
+          <label
+            ><span>Tecnologia</span
+            ><select name="technology">
+              <option value="">Todas</option>
+              <option value="Molas ensacadas">Molas ensacadas</option>
+              <option value="Espuma">Espuma</option>
+            </select></label
+          >
+          <label
+            ><span>Densidade</span
+            ><select name="density">
+              <option value="">Todas</option>
+              <option>D28</option>
+              <option>D33</option>
+              <option>D45</option>
+            </select></label
+          >
+          <label
+            ><span>Ordenar</span
+            ><select name="sort">
+              <option value="featured">Destaques</option>
+              <option value="low">Menor preço</option>
+              <option value="high">Maior preço</option>
+            </select></label
+          >
+        </form>
+        <div class="catalog-status">
+          <p id="result-count" role="status"></p>
+          <button class="text-button" id="clear-filters" type="button">
+            Limpar filtros
+          </button>
+        </div>
+        <div class="product-grid" id="products"></div>
+        <noscript
+          ><p>
+            Ative o JavaScript para filtrar e montar seu orçamento. Você também
+            pode falar diretamente pelo
+            WhatsApp.
+          </p></noscript
+        >
+        <p class="catalog-note">
+          Catálogo demonstrativo. Fotos editadas com IA a partir das referências
+          fornecidas. Ambientes podem mostrar itens vendidos separadamente.
+          Frete e disponibilidade são confirmados no atendimento.
+        </p>
+      </section>
+
+      <section class="complete-room section" id="conjuntos">
+        <figure>
+          <img
+            src="assets/kit-azul.webp"
+            width="1254"
+            height="1254"
+            alt="Conjunto azul com cabeceira capitonada, cama e divã de pé de cama DreamLord"
+            loading="lazy"
+          />
+        </figure>
+        <div>
+          <p class="eyebrow">TUDO CONVERSA. TUDO COMBINA.</p>
+          <h2>
+            Seu quarto completo.<br /><span>Seu estilo em cada peça.</span>
+          </h2>
+          <p>
+            Comece pelo colchão e combine a base, a cabeceira e aquele sofá de
+            pé de cama que faz a diferença na rotina.
+          </p>
+          <ul class="check-list">
+            <li>Escolha o tamanho do conjunto</li>
+            <li>Base simples ou baú para aproveitar o espaço</li>
+            <li>Composição e cor reunidas no orçamento</li>
+          </ul>
+          <button class="button primary" data-open="kit-completo">
+            Montar meu quarto completo
+            <span aria-hidden="true">↗</span></button
+          ><button class="text-button" data-open="kit-cama">
+            Prefiro cama, base e cabeceira →
+          </button>
+        </div>
+      </section>
+
+      <section class="payment-section section" id="pagamento">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ESCOLHA COMO PAGAR</p>
+            <h2>Conforto também<br />na hora de planejar.</h2>
+          </div>
+          <p>
+            Simule as condições no seu orçamento.<br />A contratação é combinada
+            com o atendente.
+          </p>
+        </div>
+        <div class="payment-grid">
+          <article>
+            <span class="payment-symbol" aria-hidden="true">◇</span>
+            <h3>Pix</h3>
+            <strong>5% de desconto</strong>
+            <p>O desconto aparece sobre o total dos produtos.</p>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons.svg#credit-card"></use>
+            </svg>
+            <h3>Cartão de crédito</h3>
+            <strong>Até 10x sem juros</strong>
+            <p>Escolha a quantidade de parcelas no atendimento.</p>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons.svg#clipboard-check"></use>
+            </svg>
+            <h3>Boleto</h3>
+            <strong>30% de entrada no Pix</strong>
+            <p>
+              Saldo em até 10x. Sem análise de crédito na condição demonstrada.
+            </p>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true">
+              <use href="assets/icons.svg#credit-card"></use>
+            </svg>
+            <h3>Cartão de débito</h3>
+            <strong>Pagamento à vista</strong>
+            <p>Preço de catálogo com a opção selecionada no resumo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq-section section" id="duvidas">
+        <div>
+          <p class="eyebrow">ANTES DE ESCOLHER</p>
+          <h2>Uma boa escolha<br />começa sem dúvidas.</h2>
+          <p>Quer conversar sobre seu espaço ou sobre o conjunto?</p>
+          <button class="text-button" data-help>
+            Falar com um atendente <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <div id="faq-list"></div>
+      </section>
+      <section class="closing">
+        <p class="eyebrow">DO PRIMEIRO CLIQUE À SUA ESCOLHA</p>
+        <h2>Seu próximo descanso<br />pode começar aqui.</h2>
+        <a class="button gold" href="#catalogo"
+          >Conhecer o catálogo <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="#inicio" aria-label="DreamLord, início"
+        ><img
+          src="assets/logo.png"
+          width="220"
+          height="75"
+          alt="DreamLord Colchões e Conforto"
+          loading="lazy"
+      /></a>
+      <p>
+        Projeto demonstrativo · Criado por
+        <a
+          href="https://i92hub.com.br"
+          target="_blank"
+          rel="noopener noreferrer"
+          >i92hub</a
+        >
+      </p>
+      <div>
+        <a href="privacidade.html">Política de privacidade</a
+        ><button class="text-button" data-cookie-settings>
+          Preferências de cookies
+        </button>
+      </div>
+    </footer>
+
+    <dialog
+      id="product-dialog"
+      class="product-dialog"
+      aria-labelledby="product-title"
+    ></dialog>
+    <dialog
+      id="order-dialog"
+      class="order-dialog"
+      aria-labelledby="order-title"
+    ></dialog>
+    <button
+      id="assistant-launcher"
+      class="assistant-launcher"
+      type="button"
+      aria-label="Abrir chat DreamLord"
+      aria-controls="assistant-dialog"
+      aria-expanded="false"
+    >
+      <svg class="icon" aria-hidden="true">
+        <use href="assets/icons.svg#message-circle"></use></svg
+      ><span>Vamos conversar?</span>
+    </button>
+    <dialog
+      id="assistant-dialog"
+      class="assistant-dialog"
+      aria-labelledby="assistant-title"
+    >
+      <header class="assistant-header">
+        <div>
+          <h2 id="assistant-title">DreamLord</h2>
+          <p>Assistente de compras</p>
+        </div>
+        <button
+          type="button"
+          data-chat-close
+          class="close-button"
+          aria-label="Fechar chat"
+        >
+          ×
+        </button>
+      </header>
+      <div class="assistant-tools">
+        <button type="button" data-chat-products>Escolher produto</button
+        ><button type="button" data-chat-cart>Meu orçamento</button
+        ><button type="button" data-chat-handoff>WhatsApp ↗</button>
+      </div>
+      <div
+        class="assistant-log"
+        role="log"
+        aria-live="polite"
+        aria-relevant="additions"
+        data-chat-log
+      ></div>
+      <div
+        class="assistant-actions"
+        data-chat-actions
+        aria-label="Opções do atendimento"
+      ></div>
+      <form class="assistant-form">
+        <label class="sr-only" for="assistant-message">Mensagem</label
+        ><textarea
+          id="assistant-message"
+          name="message"
+          rows="2"
+          minlength="2"
+          maxlength="600"
+          required
+          placeholder="Escreva sua dúvida…"
+        ></textarea
+        ><button
+          class="button primary"
+          type="submit"
+          aria-label="Enviar mensagem"
+        >
+          ↑
+        </button>
+      </form>
+      <p class="assistant-disclaimer">
+        Respostas da base DreamLord. Sua conversa fica nesta página até você
+        escolher o WhatsApp.
+      </p>
+    </dialog>
+    <dialog
+      id="privacy-dialog"
+      class="cookie-banner"
+      aria-labelledby="privacy-title"
+      aria-describedby="cookie-description"
+    >
+      <div>
+        <h2 id="privacy-title">Sua privacidade</h2>
+        <p id="cookie-description">
+          Salvamos apenas sua preferência. Sem cookies de publicidade nesta
+          demonstração.
+          <a href="privacidade.html">Leia a política de privacidade</a>.
+        </p>
+      </div>
+      <div class="cookie-actions">
+        <button class="button outline" data-cookie-choice="accepted">
+          Aceitar cookies</button
+        ><button class="button outline" data-cookie-choice="essential">
+          Apenas necessários
+        </button>
+      </div>
+    </dialog>
+    <p id="announcements" class="sr-only" role="status" aria-live="polite"></p>
+  </body>
+</html>
